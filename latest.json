@@ -1,0 +1,17 @@
+{
+ "version": "1.2.0",
+ "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/downloads/Trust-Issues-Setup-1.2.0.exe",
+ "sha256": "f17648b0badd86402ecaad3fb91062efb5b6f2e3078e35cba393a72c564b9d71",
+ "size": 10519010,
+ "notes": [
+  {
+   "version": "1.2.0",
+   "date": "2026-12-24",
+   "title": "Phone app and updates",
+   "items": [
+    "Players can keep Trust Issues on their phone as an app.",
+    "New versions show up on the big screen, ready to install."
+   ]
+  }
+ ]
+}
