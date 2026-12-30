@@ -1,6 +1,14 @@
 {
- "version": "1.8.2",
+ "version": "1.8.3",
  "notes": [
+  {
+   "version": "1.8.3",
+   "date": "2026-12-30",
+   "title": "No more old pages",
+   "items": [
+    "After an update, the big screen and phones always show the new version."
+   ]
+  },
   {
    "version": "1.8.2",
    "date": "2026-12-30",
@@ -97,9 +105,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.2.zip",
-  "sha256": "c68a9932bcdf9d6caf1dfad7a4bf33c59098a83da1dff8a78e7b25a4cd11ab57",
-  "size": 1098638,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.3.zip",
+  "sha256": "f26afd4dd2255db8031d3326c172ee1b469955905d4658af05b08a2b195ecff2",
+  "size": 1099168,
   "runtime": 2
  }
 }
