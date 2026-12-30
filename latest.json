@@ -1,6 +1,16 @@
 {
- "version": "1.8.3",
+ "version": "1.9.0",
  "notes": [
+  {
+   "version": "1.9.0",
+   "date": "2026-12-30",
+   "title": "Leaks, plugs and instructions",
+   "items": [
+    "Every mini-game now explains itself first and starts when you tap.",
+    "Water the Plants: no leaks allowed. Pipes glow green when sound and red when leaking, and spare ends go into plugs.",
+    "The Water the Plants challenge is smaller, with more time."
+   ]
+  },
   {
    "version": "1.8.3",
    "date": "2026-12-30",
@@ -105,9 +115,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.3.zip",
-  "sha256": "f26afd4dd2255db8031d3326c172ee1b469955905d4658af05b08a2b195ecff2",
-  "size": 1099168,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.9.0.zip",
+  "sha256": "869dec90eba6d744499fa3c9fac37a0e988275d2bd5960f132b89df7a4798d90",
+  "size": 1102043,
   "runtime": 2
  }
 }
