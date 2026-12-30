@@ -1,6 +1,14 @@
 {
- "version": "1.5.0",
+ "version": "1.5.1",
  "notes": [
+  {
+   "version": "1.5.1",
+   "date": "2026-12-30",
+   "title": "Updates finish properly",
+   "items": [
+    "Fixed updates getting stuck on \"restarts in a moment\"."
+   ]
+  },
   {
    "version": "1.5.0",
    "date": "2026-12-30",
@@ -40,9 +48,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.5.0.zip",
-  "sha256": "34e70d5f87f016e5be7ba9227c31148ab30aabaf1edf19861eab8368f56a9e28",
-  "size": 1090894,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.5.1.zip",
+  "sha256": "bf0652f746130826bce8492f598a8858722f9af77721050f92e853bebc641c7e",
+  "size": 1091587,
   "runtime": 2
  }
 }
