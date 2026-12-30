@@ -1,6 +1,17 @@
 {
- "version": "1.5.1",
+ "version": "1.6.0",
  "notes": [
+  {
+   "version": "1.6.0",
+   "date": "2026-12-30",
+   "title": "Hosts, solo play and switching links",
+   "items": [
+    "Play any mini-game solo, on a phone or on the big screen.",
+    "Click a player on the big screen to make them the host.",
+    "Leaving frees your name and passes the host role on.",
+    "Switch between the internet link and no-internet mode at any time."
+   ]
+  },
   {
    "version": "1.5.1",
    "date": "2026-12-30",
@@ -48,9 +59,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.5.1.zip",
-  "sha256": "bf0652f746130826bce8492f598a8858722f9af77721050f92e853bebc641c7e",
-  "size": 1091587,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.6.0.zip",
+  "sha256": "7d337f6ae67863042f3d3ec08219c63028f72243e04bfea664a2d71e4c2ad22f",
+  "size": 1095184,
   "runtime": 2
  }
 }
