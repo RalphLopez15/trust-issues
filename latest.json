@@ -1,6 +1,17 @@
 {
- "version": "1.4.0",
+ "version": "1.5.0",
  "notes": [
+  {
+   "version": "1.5.0",
+   "date": "2026-12-30",
+   "title": "New chores and challenges",
+   "items": [
+    "Three new mini-games: Mow the Lawn, Feed the Cat and Replace the Lightbulb.",
+    "Sort the Laundry is a messy room to dig through now.",
+    "Challenge mode: a harder chore for a bonus.",
+    "Blackouts end when someone changes the bulb."
+   ]
+  },
   {
    "version": "1.4.0",
    "date": "2026-12-25",
@@ -29,9 +40,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.4.0.zip",
-  "sha256": "5beff687b275b1c53f7a17a5271a158ffc5a397b94b4f4d11a05e1dffac78c28",
-  "size": 1078779,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.5.0.zip",
+  "sha256": "34e70d5f87f016e5be7ba9227c31148ab30aabaf1edf19861eab8368f56a9e28",
+  "size": 1090894,
   "runtime": 2
  }
 }
