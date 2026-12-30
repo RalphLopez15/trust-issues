@@ -1,6 +1,15 @@
 {
- "version": "1.8.1",
+ "version": "1.8.2",
  "notes": [
+  {
+   "version": "1.8.2",
+   "date": "2026-12-30",
+   "title": "Big screen fits smaller screens",
+   "items": [
+    "The no-internet button and updates no longer get cut off on smaller screens.",
+    "Opening the game again checks for updates right away."
+   ]
+  },
   {
    "version": "1.8.1",
    "date": "2026-12-30",
@@ -88,9 +97,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.1.zip",
-  "sha256": "e3909e0d4039d48992d470f10da73c8d5d44eaae0a62f3be70f9d3166b2cf519",
-  "size": 1098460,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.2.zip",
+  "sha256": "c68a9932bcdf9d6caf1dfad7a4bf33c59098a83da1dff8a78e7b25a4cd11ab57",
+  "size": 1098638,
   "runtime": 2
  }
 }
