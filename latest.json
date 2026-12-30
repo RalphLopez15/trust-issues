@@ -1,6 +1,15 @@
 {
- "version": "1.8.0",
+ "version": "1.8.1",
  "notes": [
+  {
+   "version": "1.8.1",
+   "date": "2026-12-30",
+   "title": "Join code fix",
+   "items": [
+    "The join code only appears once phones can really use it.",
+    "The big screen shows your version, with a button to check for updates."
+   ]
+  },
   {
    "version": "1.8.0",
    "date": "2026-12-30",
@@ -79,9 +88,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.0.zip",
-  "sha256": "ab3fd9b14b7baa79c874e41122733de9eb60382c22f55b663e6ae60795a3c484",
-  "size": 1097136,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.1.zip",
+  "sha256": "e3909e0d4039d48992d470f10da73c8d5d44eaae0a62f3be70f9d3166b2cf519",
+  "size": 1098460,
   "runtime": 2
  }
 }
