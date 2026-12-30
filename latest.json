@@ -1,6 +1,17 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "notes": [
+  {
+   "version": "1.7.0",
+   "date": "2026-12-30",
+   "title": "Mini-game tune-up",
+   "items": [
+    "Mow the Lawn has three lanes and is much harder.",
+    "Feed the Cat has three bowls. Hit 70% to pass, or 90% in a challenge.",
+    "Fix the Wifi lets you replay one pattern per attempt.",
+    "Replace the Lightbulb has a challenge, with extra screws and parts."
+   ]
+  },
   {
    "version": "1.6.0",
    "date": "2026-12-30",
@@ -59,9 +70,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.6.0.zip",
-  "sha256": "7d337f6ae67863042f3d3ec08219c63028f72243e04bfea664a2d71e4c2ad22f",
-  "size": 1095184,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.7.0.zip",
+  "sha256": "965b0f89c6796eb9eb9384df8fc6ee0dd233f856868424c4246472e17c1bc47d",
+  "size": 1096912,
   "runtime": 2
  }
 }
