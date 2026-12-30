@@ -1,6 +1,15 @@
 {
- "version": "1.9.0",
+ "version": "1.10.0",
  "notes": [
+  {
+   "version": "1.10.0",
+   "date": "2026-12-30",
+   "title": "Sound",
+   "items": [
+    "Every mini-game has its own sounds, with a sound switch on the start screen.",
+    "Fix the Wifi: each button has its own tone, and teal is now green."
+   ]
+  },
   {
    "version": "1.9.0",
    "date": "2026-12-30",
@@ -115,9 +124,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.9.0.zip",
-  "sha256": "869dec90eba6d744499fa3c9fac37a0e988275d2bd5960f132b89df7a4798d90",
-  "size": 1102043,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.10.0.zip",
+  "sha256": "7fdfb46993706d01b5305321dd85804bd94a0ec7ab014b34bd39c780a002f934",
+  "size": 1105291,
   "runtime": 2
  }
 }
