@@ -1,6 +1,16 @@
 {
- "version": "1.10.0",
+ "version": "1.11.0",
  "notes": [
+  {
+   "version": "1.11.0",
+   "date": "2026-12-30",
+   "title": "Music",
+   "items": [
+    "Quiet background music in every mini-game. It speeds up when time is short.",
+    "The clock glows and pulses when you're running out of time.",
+    "Leaking pipes drip instead of hissing. The vacuum and mower are much quieter."
+   ]
+  },
   {
    "version": "1.10.0",
    "date": "2026-12-30",
@@ -124,9 +134,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.10.0.zip",
-  "sha256": "7fdfb46993706d01b5305321dd85804bd94a0ec7ab014b34bd39c780a002f934",
-  "size": 1105291,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.11.0.zip",
+  "sha256": "39cb957f7f8a5a2d8100dc369f3b9b4b943ca9d20f105aeb56539bb81a2693d8",
+  "size": 1106528,
   "runtime": 2
  }
 }
