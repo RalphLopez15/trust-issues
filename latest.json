@@ -1,6 +1,15 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "notes": [
+  {
+   "version": "1.8.0",
+   "date": "2026-12-30",
+   "title": "Water the Plants, rebuilt",
+   "items": [
+    "Water the Plants is now a pipe puzzle: turn the pipes to get water to all three plants.",
+    "The Lightbulb challenge has 15 seconds less."
+   ]
+  },
   {
    "version": "1.7.0",
    "date": "2026-12-30",
@@ -70,9 +79,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.7.0.zip",
-  "sha256": "965b0f89c6796eb9eb9384df8fc6ee0dd233f856868424c4246472e17c1bc47d",
-  "size": 1096912,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.8.0.zip",
+  "sha256": "ab3fd9b14b7baa79c874e41122733de9eb60382c22f55b663e6ae60795a3c484",
+  "size": 1097136,
   "runtime": 2
  }
 }
