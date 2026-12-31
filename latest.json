@@ -1,6 +1,16 @@
 {
- "version": "1.11.1",
+ "version": "1.12.0",
  "notes": [
+  {
+   "version": "1.12.0",
+   "date": "2026-12-31",
+   "title": "Mom and Dad",
+   "items": [
+    "Mom and Dad set the scene before each game, and call when things go wrong.",
+    "Rebels get fake calls, so a ringing phone doesn't prove anyone is innocent.",
+    "A sound switch on the big screen."
+   ]
+  },
   {
    "version": "1.11.1",
    "date": "2026-12-30",
@@ -142,9 +152,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.11.1.zip",
-  "sha256": "7365854ac1300c290a6ee6c9761817f1d178c0f2d28e2b94bce93ff89fea40b4",
-  "size": 1106528,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.12.0.zip",
+  "sha256": "a23cba3b98caaac60d92f8c5f39d935ed7eb5e0f0f0d74b5194433ca4f44161e",
+  "size": 3759583,
   "runtime": 2
  }
 }
