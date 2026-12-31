@@ -1,6 +1,14 @@
 {
- "version": "1.12.0",
+ "version": "1.12.1",
  "notes": [
+  {
+   "version": "1.12.1",
+   "date": "2026-12-31",
+   "title": "Simpler start",
+   "items": [
+    "Click the big screen once to turn on Mom and Dad's voices."
+   ]
+  },
   {
    "version": "1.12.0",
    "date": "2026-12-31",
@@ -152,9 +160,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.12.0.zip",
-  "sha256": "a23cba3b98caaac60d92f8c5f39d935ed7eb5e0f0f0d74b5194433ca4f44161e",
-  "size": 3759583,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.12.1.zip",
+  "sha256": "1b5110448c817670d7141bf68e258087d5476de22c844ea5672d03524f5441fe",
+  "size": 3759650,
   "runtime": 2
  }
 }
