@@ -1,6 +1,14 @@
 {
- "version": "1.11.0",
+ "version": "1.11.1",
  "notes": [
+  {
+   "version": "1.11.1",
+   "date": "2026-12-30",
+   "title": "Quieter music",
+   "items": [
+    "The background music is about a third quieter."
+   ]
+  },
   {
    "version": "1.11.0",
    "date": "2026-12-30",
@@ -134,8 +142,8 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.11.0.zip",
-  "sha256": "39cb957f7f8a5a2d8100dc369f3b9b4b943ca9d20f105aeb56539bb81a2693d8",
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.11.1.zip",
+  "sha256": "7365854ac1300c290a6ee6c9761817f1d178c0f2d28e2b94bce93ff89fea40b4",
   "size": 1106528,
   "runtime": 2
  }
