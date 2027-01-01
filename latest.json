@@ -1,6 +1,14 @@
 {
- "version": "1.17.0",
+ "version": "1.18.0",
  "notes": [
+  {
+   "version": "1.18.0",
+   "date": "2027-01-01",
+   "title": "Five more mini-games: 25 in all",
+   "items": [
+    "New chores: Chop the Veggies, Match the Socks, Load the Dishwasher, Catch the Leaks and Paint the Fence."
+   ]
+  },
   {
    "version": "1.17.0",
    "date": "2027-01-01",
@@ -214,9 +222,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.17.0.zip",
-  "sha256": "0d31e01b0b53bb29448476da2298f4862cc144f143bd5602d5f99d03d36304ec",
-  "size": 3800141,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.18.0.zip",
+  "sha256": "fa7c16b3013466c3e8ad05afa0a17d93f0f3ffe0e0fbfa6bd5211b46396a6e1b",
+  "size": 3812656,
   "runtime": 2
  }
 }
