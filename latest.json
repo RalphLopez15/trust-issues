@@ -1,6 +1,15 @@
 {
- "version": "1.16.0",
+ "version": "1.17.0",
  "notes": [
+  {
+   "version": "1.17.0",
+   "date": "2027-01-01",
+   "title": "All 20 mini-games are in",
+   "items": [
+    "Put Away the Groceries, Set the Table, Find the Remote and Take Out the Trash are now real chores.",
+    "The grocery counter moves about twice as fast."
+   ]
+  },
   {
    "version": "1.16.0",
    "date": "2027-01-01",
@@ -205,9 +214,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.16.0.zip",
-  "sha256": "121cad0bd188180b03cc3aaf5a1f638aae5c1ba6edb6bc3ea03ccb8fe7411edc",
-  "size": 3800291,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.17.0.zip",
+  "sha256": "0d31e01b0b53bb29448476da2298f4862cc144f143bd5602d5f99d03d36304ec",
+  "size": 3800141,
   "runtime": 2
  }
 }
