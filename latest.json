@@ -1,6 +1,14 @@
 {
- "version": "1.18.0",
+ "version": "1.19.0",
  "notes": [
+  {
+   "version": "1.19.0",
+   "date": "2027-01-01",
+   "title": "Chores that suit the room",
+   "items": [
+    "Chores mostly show up in rooms where they make sense. If your house has no room for one, like mowing the lawn, it can turn up anywhere."
+   ]
+  },
   {
    "version": "1.18.0",
    "date": "2027-01-01",
@@ -222,9 +230,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.18.0.zip",
-  "sha256": "fa7c16b3013466c3e8ad05afa0a17d93f0f3ffe0e0fbfa6bd5211b46396a6e1b",
-  "size": 3812656,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.19.0.zip",
+  "sha256": "423be550abb6f3a377303782fc534f8065cfe1112598f1a2cb21175cba4b17bf",
+  "size": 3813067,
   "runtime": 2
  }
 }
