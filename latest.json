@@ -1,6 +1,15 @@
 {
- "version": "1.14.0",
+ "version": "1.15.0",
  "notes": [
+  {
+   "version": "1.15.0",
+   "date": "2027-01-01",
+   "title": "Four new chores, seven to try",
+   "items": [
+    "Clean the Webs, Fix the Computer, Build the Furniture and Untangle the Lights are now real chores.",
+    "Play solo has six more to try, plus a new look for Clean the Bathroom."
+   ]
+  },
   {
    "version": "1.14.0",
    "date": "2027-01-01",
@@ -186,9 +195,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.14.0.zip",
-  "sha256": "1069671542b33dadc3b205534158f9842381b331aa780d4824e214c680a6aefc",
-  "size": 3778998,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.15.0.zip",
+  "sha256": "7577cfb6e7e357d0684613f42e38c9a11802f5d09b6a8e103af58b97ad1913f3",
+  "size": 3796948,
   "runtime": 2
  }
 }
