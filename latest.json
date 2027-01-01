@@ -1,6 +1,14 @@
 {
- "version": "1.13.0",
+ "version": "1.13.1",
  "notes": [
+  {
+   "version": "1.13.1",
+   "date": "2027-01-01",
+   "title": "More laundry",
+   "items": [
+    "Sort the Laundry has more clothes, spread all over the room."
+   ]
+  },
   {
    "version": "1.13.0",
    "date": "2027-01-01",
@@ -169,9 +177,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.13.0.zip",
-  "sha256": "7828afcb7d732dfa6c0f9bc2aa4e125c856d0be81aaf5295bd0ac3c4359e3cb6",
-  "size": 3760644,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.13.1.zip",
+  "sha256": "ad18111588c3bbb13b2861d5b91fdaf108662742bf50a2a88ccb9d306d174414",
+  "size": 3760666,
   "runtime": 2
  }
 }
