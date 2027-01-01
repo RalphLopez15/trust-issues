@@ -1,6 +1,16 @@
 {
- "version": "1.15.0",
+ "version": "1.16.0",
  "notes": [
+  {
+   "version": "1.16.0",
+   "date": "2027-01-01",
+   "title": "Three more chores, and challenges that say what's different",
+   "items": [
+    "Clean the Bathroom, Flip the Pancakes and Hang the Pictures are now real chores.",
+    "Every challenge tells you what's different before it starts.",
+    "Four more in Play solo, reworked: groceries, the table, the remote and the trash."
+   ]
+  },
   {
    "version": "1.15.0",
    "date": "2027-01-01",
@@ -195,9 +205,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.15.0.zip",
-  "sha256": "7577cfb6e7e357d0684613f42e38c9a11802f5d09b6a8e103af58b97ad1913f3",
-  "size": 3796948,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.16.0.zip",
+  "sha256": "121cad0bd188180b03cc3aaf5a1f638aae5c1ba6edb6bc3ea03ccb8fe7411edc",
+  "size": 3800291,
   "runtime": 2
  }
 }
