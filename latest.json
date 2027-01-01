@@ -1,6 +1,15 @@
 {
- "version": "1.13.1",
+ "version": "1.14.0",
  "notes": [
+  {
+   "version": "1.14.0",
+   "date": "2027-01-01",
+   "title": "Five new games to try",
+   "items": [
+    "Play solo has five new mini-games: Clean the Webs, Fix the Computer, Clean the Bathroom, Build the Furniture and Untangle the Lights.",
+    "Everyone gets more of a mix of chores, and the next game remembers what you already had."
+   ]
+  },
   {
    "version": "1.13.1",
    "date": "2027-01-01",
@@ -177,9 +186,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.13.1.zip",
-  "sha256": "ad18111588c3bbb13b2861d5b91fdaf108662742bf50a2a88ccb9d306d174414",
-  "size": 3760666,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.14.0.zip",
+  "sha256": "1069671542b33dadc3b205534158f9842381b331aa780d4824e214c680a6aefc",
+  "size": 3778998,
   "runtime": 2
  }
 }
