@@ -1,6 +1,16 @@
 {
- "version": "1.24.1",
+ "version": "1.25.0",
  "notes": [
+  {
+   "version": "1.25.0",
+   "date": "2027-01-02",
+   "title": "Strikes matter in a blackout",
+   "items": [
+    "Grounded players wait 15 seconds after every scan while hunting for breakers.",
+    "Slowed players take longer to change the bulb, and it uses up one of their slowed chores.",
+    "When half the living players are grounded, everyone gets to vote. You can change that in the control room's Balance panel."
+   ]
+  },
   {
    "version": "1.24.1",
    "date": "2027-01-02",
@@ -297,9 +307,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.24.1.zip",
-  "sha256": "c55c6f192e4dfba607b92b13ad1425f272fab6b2a053ae87529dfa2b960a3085",
-  "size": 3894624,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.25.0.zip",
+  "sha256": "0d38746b27905b043fbab97f2081185b47b49fd92eeac44fe0a41bf79b55142f",
+  "size": 3895430,
   "runtime": 2
  }
 }
