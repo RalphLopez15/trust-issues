@@ -1,6 +1,14 @@
 {
- "version": "1.24.0",
+ "version": "1.24.1",
  "notes": [
+  {
+   "version": "1.24.1",
+   "date": "2027-01-02",
+   "title": "Tidier big screen",
+   "items": [
+    "Easier to read buttons and update notes on the big screen."
+   ]
+  },
   {
    "version": "1.24.0",
    "date": "2027-01-02",
@@ -289,9 +297,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.24.0.zip",
-  "sha256": "4270c122ccd3e33b112fb79e6c86543c94367798bb493f6c390c812250552acb",
-  "size": 3894557,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.24.1.zip",
+  "sha256": "c55c6f192e4dfba607b92b13ad1425f272fab6b2a053ae87529dfa2b960a3085",
+  "size": 3894624,
   "runtime": 2
  }
 }
