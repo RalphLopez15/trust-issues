@@ -1,6 +1,14 @@
 {
- "version": "1.21.0",
+ "version": "1.21.1",
  "notes": [
+  {
+   "version": "1.21.1",
+   "date": "2027-01-02",
+   "title": "Being grounded is private",
+   "items": [
+    "Only you know when you're grounded. The big screen and other phones no longer show it, so it's up to you to tell people."
+   ]
+  },
   {
    "version": "1.21.0",
    "date": "2027-01-02",
@@ -250,9 +258,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.21.0.zip",
-  "sha256": "2252ef00410541850ce053680aa8222bf353d5165ee340397fd07cd528a612e1",
-  "size": 3838333,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.21.1.zip",
+  "sha256": "8f10b11643ba114eef7593b316bf08961829c6d7bde9644b1252902cd76ac0bd",
+  "size": 3838340,
   "runtime": 2
  }
 }
