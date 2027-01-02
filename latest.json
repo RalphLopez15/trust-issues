@@ -1,6 +1,17 @@
 {
- "version": "1.23.0",
+ "version": "1.24.0",
  "notes": [
+  {
+   "version": "1.24.0",
+   "date": "2027-01-02",
+   "title": "A whole new look. Three of them",
+   "items": [
+    "Every game now gets one of three looks at random, on the big screen and on phones: the house at dusk, the fridge door, or a comic book.",
+    "Make your own character when you join: skin tone, hair or headwear, shirt and extras. Nobody can wear the same shirt.",
+    "Everyone's Chores screen looks the same now. Your role, powers and goal are under a new Secret tab.",
+    "The control room can switch the look at any time."
+   ]
+  },
   {
    "version": "1.23.0",
    "date": "2027-01-02",
@@ -278,9 +289,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.23.0.zip",
-  "sha256": "4373bd9b78fc43e8cc5570cb6e3b0d4819d670698c4df2df8aac159a75d19486",
-  "size": 3839212,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.24.0.zip",
+  "sha256": "4270c122ccd3e33b112fb79e6c86543c94367798bb493f6c390c812250552acb",
+  "size": 3894557,
   "runtime": 2
  }
 }
