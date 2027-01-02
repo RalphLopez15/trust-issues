@@ -136,7 +136,8 @@
 
   .bsmenu{position:absolute; bottom:88px; right:18px; z-index:40; display:flex; flex-direction:column; gap:8px; align-items:flex-end;}
   .bsfab{width:54px; height:54px; border-radius:50%; border:1px solid var(--purple); background:#241d17; color:var(--purple); font-size:22px; display:grid; place-items:center; cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,.5);}
-  .bspanel{background:#1d1712; border:1px solid #36291f; border-radius:16px; padding:10px; width:236px; animation:fade .2s ease;}
+  .bspanel{background:#1d1712; border:1px solid #36291f; border-radius:16px; padding:10px; width:264px; max-height:70vh; overflow:auto; animation:fade .2s ease;}
+  .herd{padding:6px 8px 12px} .herd .nm{font-weight:800; font-size:16px; color:var(--purple); margin-bottom:6px} .herd>div:not(.nm){display:flex; justify-content:space-between; align-items:center; gap:10px; padding:5px 0; font-size:15px} .herd .ok{opacity:.55} .herd em{display:flex; gap:5px; font-style:normal; font-size:14px} .herd i{width:13px; height:13px; border-radius:50%; border:2px solid var(--purple)} .herd i.on{background:var(--purple)} .herd p{margin:8px 0 0; font-size:13px; line-height:1.35; color:var(--muted,#a99683)}
   .bspanel .it{display:flex; gap:11px; align-items:flex-start; padding:11px; border-radius:11px; cursor:pointer;}
   .bspanel .it:hover{background:#241d17;}
   .bspanel .it .i{font-size:17px;} .bspanel .it .nm{font-weight:700; font-size:14px;} .bspanel .it .ds{font-size:11px; color:var(--faint); margin-top:1px;}

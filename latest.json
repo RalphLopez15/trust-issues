@@ -1,6 +1,16 @@
 {
- "version": "1.21.1",
+ "version": "1.22.0",
  "notes": [
+  {
+   "version": "1.22.0",
+   "date": "2027-01-02",
+   "title": "Votes are final, and a new Black Sheep goal",
+   "items": [
+    "Whoever the vote picks is out for good, right or wrong. Nobody finds out their role until the end.",
+    "The Black Sheep wins once everyone but the Rebels has had 2 strikes at some point, or is out. Strikes that were worked off still count.",
+    "The Black Sheep can tap the joker to see where everyone is at."
+   ]
+  },
   {
    "version": "1.21.1",
    "date": "2027-01-02",
@@ -258,9 +268,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.21.1.zip",
-  "sha256": "8f10b11643ba114eef7593b316bf08961829c6d7bde9644b1252902cd76ac0bd",
-  "size": 3838340,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.22.0.zip",
+  "sha256": "6c59d4245cb690ed414d6d123fdfb743acaaa65863cdd56085d4a92416a14828",
+  "size": 3838418,
   "runtime": 2
  }
 }
