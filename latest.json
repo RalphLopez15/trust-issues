@@ -1,6 +1,16 @@
 {
- "version": "1.22.0",
+ "version": "1.23.0",
  "notes": [
+  {
+   "version": "1.23.0",
+   "date": "2027-01-02",
+   "title": "A fairer fight at every size",
+   "items": [
+    "Waits, chores and Check-In time now fit how many are playing, so Siblings and Rebels have about even odds. Numbers you set yourself stay as they are.",
+    "The Black Sheep also wins when the Siblings win. All of their chores and votes count now.",
+    "Test players vote more like a real group."
+   ]
+  },
   {
    "version": "1.22.0",
    "date": "2027-01-02",
@@ -268,9 +278,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.22.0.zip",
-  "sha256": "6c59d4245cb690ed414d6d123fdfb743acaaa65863cdd56085d4a92416a14828",
-  "size": 3838418,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.23.0.zip",
+  "sha256": "4373bd9b78fc43e8cc5570cb6e3b0d4819d670698c4df2df8aac159a75d19486",
+  "size": 3839212,
   "runtime": 2
  }
 }
