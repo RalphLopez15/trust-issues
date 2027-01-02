@@ -1,6 +1,16 @@
 {
- "version": "1.20.0",
+ "version": "1.21.0",
  "notes": [
+  {
+   "version": "1.21.0",
+   "date": "2027-01-02",
+   "title": "Adjust the balance while you play",
+   "items": [
+    "The control room (Ctrl+Shift+X) has a Balance button: change waits, trap lengths, strikes and more during a game. Changes work right away and are remembered.",
+    "Each game's strikes, traps and Check-Ins are counted, so you can compare games.",
+    "Test players who are Rebels now use their tools once they're ready."
+   ]
+  },
   {
    "version": "1.20.0",
    "date": "2027-01-01",
@@ -240,9 +250,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.20.0.zip",
-  "sha256": "2cb0e26d3e8053c38866f617da0d9d5380eec7884711fffaa786475b9c8613b1",
-  "size": 3832684,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.21.0.zip",
+  "sha256": "2252ef00410541850ce053680aa8222bf353d5165ee340397fd07cd528a612e1",
+  "size": 3838333,
   "runtime": 2
  }
 }
