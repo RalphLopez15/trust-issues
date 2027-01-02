@@ -1,6 +1,16 @@
 {
- "version": "1.19.0",
+ "version": "1.20.0",
  "notes": [
+  {
+   "version": "1.20.0",
+   "date": "2027-01-01",
+   "title": "Control room and test players",
+   "items": [
+    "Press Ctrl+Shift+X on the big screen for the control room: see everything in a running game and fix what's stuck.",
+    "Test players can fill empty seats, so you can try a full game alone.",
+    "Fixed: the game could trip when a vote removed the last Rebel."
+   ]
+  },
   {
    "version": "1.19.0",
    "date": "2027-01-01",
@@ -230,9 +240,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.19.0.zip",
-  "sha256": "423be550abb6f3a377303782fc534f8065cfe1112598f1a2cb21175cba4b17bf",
-  "size": 3813067,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.20.0.zip",
+  "sha256": "2cb0e26d3e8053c38866f617da0d9d5380eec7884711fffaa786475b9c8613b1",
+  "size": 3832684,
   "runtime": 2
  }
 }
