@@ -1,6 +1,17 @@
 {
- "version": "1.25.0",
+ "version": "1.26.0",
  "notes": [
+  {
+   "version": "1.26.0",
+   "date": "2027-01-02",
+   "title": "Burst pipe",
+   "items": [
+    "New sabotage: Rebels can burst a pipe. It springs two leaks in two rooms, and two different people have to fix them, one each.",
+    "New mini-game to go with it: Fix the Burst Pipe. Tape up the leaks while you keep the pressure down.",
+    "If nobody fixes a blackout or a burst pipe in time, 15% of the chores come undone. You can change that in the control room's Balance panel.",
+    "Mom and Dad have new lines for both."
+   ]
+  },
   {
    "version": "1.25.0",
    "date": "2027-01-02",
@@ -307,9 +318,9 @@
   }
  ],
  "files": {
-  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.25.0.zip",
-  "sha256": "0d38746b27905b043fbab97f2081185b47b49fd92eeac44fe0a41bf79b55142f",
-  "size": 3895430,
+  "url": "https://raw.githubusercontent.com/RalphLopez15/trust-issues/main/packages/trust-issues-1.26.0.zip",
+  "sha256": "665d8ba9690a2be5dc65036cd02115062e1173569a8c5538052d80aa6512ccb9",
+  "size": 4062215,
   "runtime": 2
  }
 }

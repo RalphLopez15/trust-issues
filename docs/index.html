@@ -54,14 +54,15 @@
   .pic{position:relative;overflow:hidden} .pic>.ta-d{display:block;position:absolute;inset:0} .pic>.ta-d>svg,.pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .fig{position:absolute;left:0;right:0;bottom:0;top:calc(var(--st) + 8px);display:flex;justify-content:center;align-items:flex-end} .fig>.ta-d>svg,.figrel>.ta-d>svg{height:100%;width:auto;max-width:92%} .fig>.ta-d,.figrel>.ta-d{height:100%;display:flex;align-items:flex-end;justify-content:center}
   .figrel{position:relative;width:100%;height:100%;display:flex;justify-content:center;align-items:flex-end} .figrel>.ta-d:has(>svg[style*=absolute]){position:absolute;inset:0;pointer-events:none} .figrel>.ta-d>svg[style*=absolute]:not(.mop){width:100%;height:100%;max-width:none} .figrel>.ta-d:not(:has(>svg[style*=absolute])){position:relative}
-  .tabview .fig,.alarm .fig{left:auto;right:6px;top:34%;width:58%}
+  .tabview .act:not(.tone-flood) .fig,.alarm .fig{left:auto;right:6px;top:34%;width:58%}
   .banner{padding:10px 14px;border-radius:12px;background:#ffe0a3;color:#4a2c08;font-size:16px;font-weight:700;line-height:1.3}
+  .leaks{display:grid;gap:8px} .leaks>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 12px;border-radius:12px;background:#d9ebff;color:#12315e;font-size:16px;line-height:1.2} .leaks b{display:block;font-size:19px} .leaks em{font-style:normal;font-weight:800;color:#a02a18} .leaks .ok{background:#d3f0dd} .leaks .ok em{color:#14665a} .pour{display:block;width:100%;text-align:left;background:#2f6fc4;color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px;margin-bottom:10px}
   .known{display:grid;gap:8px}.known>div{display:flex;align-items:center;gap:12px;font-size:16px}.known b{display:block;font-size:19px;line-height:1.15}
   .tagline{display:block;font-size:22px;line-height:1.18;font-weight:800}
   /* dusk */
   [data-look=dusk] .tabview .chips{position:absolute;left:0;right:0;top:0} [data-look=dusk] .act>.pic{flex:1;min-height:0} .sheet{flex:none;max-height:76%;display:flex;flex-direction:column;background:var(--card);color:var(--cink);border-radius:28px 28px 0 0;padding:20px 20px calc(24px + var(--sb));z-index:2;margin-top:-22px;position:relative;scrollbar-width:none} .sheet .foot{margin-top:16px;flex:none} .sheet .say{flex:0 1 auto;min-height:0;overflow-y:auto;scrollbar-width:none} [data-look=dusk] .tabview .sheet{max-height:80%}
   [data-look=dusk] .tabview .sheet{margin:-26px 14px 20px;border-radius:26px;box-shadow:0 8px 0 var(--sh);padding-bottom:26px}
-  .tone-sibling,.tone-rebel,.tone-black_sheep,.tone-goo,.tone-meet,.tone-vote,.tone-ghost,.tone-fire,.tone-dark,.tone-calm{--dk:#0c3d39}.tone-rebel,.tone-vote{--dk:#3d0f14}.tone-black_sheep{--dk:#2f1650}.tone-goo{--dk:#2a1638}.tone-meet{--dk:#1f1746}.tone-ghost,.tone-dark{--dk:#14122e}.tone-fire{--dk:#3d1a14}.tone-calm{--dk:#123444}
+  .tone-sibling,.tone-rebel,.tone-black_sheep,.tone-goo,.tone-meet,.tone-vote,.tone-ghost,.tone-fire,.tone-dark,.tone-calm,.tone-flood{--dk:#0c3d39}.tone-rebel,.tone-vote{--dk:#3d0f14}.tone-black_sheep{--dk:#2f1650}.tone-goo{--dk:#2a1638}.tone-meet{--dk:#1f1746}.tone-ghost,.tone-dark{--dk:#14122e}.tone-fire{--dk:#3d1a14}.tone-calm{--dk:#123444}.tone-flood{--dk:#12315e}
   [data-look=dusk] .act[class*=tone-]:not(.tone-chore,.tone-alarm) .sheet{background:var(--dk);color:#fff6e6;--hc:#ffd25c;--soft:#f0e4d6} 
   [data-look=dusk] .reveal .sheet .h{font-size:64px!important;color:#fff6e6} [data-look=dusk] .act .tagline{color:#ffd25c} [data-look=dusk] .pic{background-size:cover}
   /* fridge */
@@ -135,7 +136,7 @@
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   .frame b.long{font-size:13.5px} [data-look=fridge] .frame b.long{font-size:16px} [data-look=loud] .frame b.long{font-size:15px}
-  @media(max-height:700px){.act .say{font-size:16px} .banner{font-size:15px;padding:8px 12px} .pola{min-height:84px!important} .act .foot .tiny{margin-top:12px} .tabview .act .btn{min-height:54px} .vcard .in{height:80px} [data-look=fridge] .paper{gap:10px;padding-top:24px}}
+  @media(max-height:700px){.leaks{grid-template-columns:1fr 1fr} .leaks>div{display:block} .leaks b{font-size:17px} .act .say{font-size:16px} .banner{font-size:15px;padding:8px 12px} .pola{min-height:84px!important} .act .foot .tiny{margin-top:12px} .tabview .act .btn{min-height:54px} .vcard .in{height:80px} [data-look=fridge] .paper{gap:10px;padding-top:24px}}
 </style></head>
 <body><div class="phone"><div class="notch"></div><div id="root"></div></div>
 <script src="vendor/react.js"></script>
